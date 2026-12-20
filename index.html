@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebLigera · Páginas web económicas desde 10 €/mes</title>
+<meta name="claude:search" content="Página de aterrizaje en español de una empresa ficticia que vende páginas web económicas con cuota mensual todo incluido. Muestra precios de tres planes, qué incluye, preguntas frecuentes, opiniones y un formulario de presupuesto. Diseño limpio en azul y amarillo. Parecida a la web de un diseñador de webs baratas para autónomos y pymes.">
+<style>
+:root{--bg:#ffffff;--bg2:#f2f6fc;--ink:#14233b;--mut:#51627d;--pri:#1d5fd1;--pri-ink:#fff;--acc:#ffc233;--acc-ink:#14233b;--card:#fff;--line:#dbe4f1;--ok:#17a05d;--no:#c8485a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--bg2:#131f35;--ink:#eaf0fb;--mut:#9fb0cc;--pri:#5b92f0;--pri-ink:#0b1424;--card:#172540;--line:#26385a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1626;--bg2:#131f35;--ink:#eaf0fb;--mut:#9fb0cc;--pri:#5b92f0;--pri-ink:#0b1424;--card:#172540;--line:#26385a;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.5px}
+.logo b{color:var(--pri)}
+.nav nav{display:flex;gap:20px;font-size:14px}
+.nav nav a{text-decoration:none;color:var(--mut)}
+.btn{display:inline-block;background:var(--acc);color:var(--acc-ink);font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.pri{background:var(--pri);color:var(--pri-ink)}
+.btn.sm{padding:8px 16px;font-size:14px}
+@media(max-width:700px){.nav nav{display:none}}
+.hero{background:linear-gradient(135deg,#1d5fd1,#0f3a8a);color:#fff;padding:64px 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.1;margin:0 0 12px}
+.hero p{font-size:18px;opacity:.92;margin:0 0 22px}
+.price-badge{background:var(--acc);color:#14233b;border-radius:20px;padding:24px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.price-badge small{display:block;font-weight:600}
+.price-badge strong{font-size:68px;line-height:1}
+.price-badge span{display:block;font-weight:800;letter-spacing:1px}
+.price-badge em{display:block;font-style:normal;font-size:14px;margin-top:10px}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+section{padding:64px 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(26px,3.6vw,36px);margin:0 0 8px;line-height:1.2}
+.sub{color:var(--mut);margin:0 0 32px;max-width:640px}
+.center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:8px 0}
+.ico{font-size:30px}
+.inc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px 28px}
+.inc li{padding-left:28px;position:relative}
+.inc li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.plan{position:relative;text-align:center}
+.plan.best{border:2px solid var(--pri)}
+.tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--pri);color:var(--pri-ink);font-size:12px;font-weight:700;padding:4px 14px;border-radius:999px}
+.plan .p{font-size:44px;font-weight:800;margin:6px 0}
+.plan .p small{font-size:16px;color:var(--mut);font-weight:500}
+.plan ul{list-style:none;padding:0;margin:16px 0 22px;text-align:left;font-size:15px}
+.plan li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.plan li.y::before{content:"✓ ";color:var(--ok);font-weight:800}
+.plan li.n::before{content:"✕ ";color:var(--no);font-weight:800}
+.note{font-size:13px;color:var(--mut);text-align:center;margin-top:18px}
+.blocks{max-width:380px;margin:0 auto;border:2px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.blocks div{padding:16px;text-align:center;font-weight:600;border-bottom:1px solid var(--line)}
+.blocks div:nth-child(1){background:var(--pri);color:var(--pri-ink)}
+.blocks div:last-child{border:0;background:var(--bg2);color:var(--mut);font-size:13px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:800px){.split{grid-template-columns:1fr}}
+.stars{color:var(--acc);letter-spacing:2px}
+.quote{font-size:15px;margin:8px 0 12px}
+.who{font-weight:700;font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:var(--mut)}
+form{display:grid;gap:14px;max-width:560px;margin:0 auto}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-weight:400;font-size:13px}
+.chk input{width:auto}
+#ok{display:none;background:var(--ok);color:#fff;padding:14px;border-radius:10px;text-align:center;font-weight:600}
+footer{background:#0e1a30;color:#c4d1ea;padding:36px 0;font-size:14px;text-align:center}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#inicio">Web<b>Ligera</b></a>
+<nav><a href="#incluye">Qué incluye</a><a href="#precios">Precios</a><a href="#opiniones">Opiniones</a><a href="#faq">Preguntas</a></nav>
+<a class="btn sm" href="#presupuesto">Pedir presupuesto</a>
+</div></header>
+
+<section class="hero" id="inicio" style="padding:64px 0"><div class="wrap">
+<div>
+<h1>Páginas web baratas.<br>¡Todo incluido!</h1>
+<p>Tu web totalmente terminada, “llave en mano”, por una cuota mensual fija. Sin permanencia y sin sorpresas.</p>
+<a class="btn" href="#presupuesto">Pedir presupuesto gratis</a>
+</div>
+<div class="price-badge"><small>Por solo</small><strong>15€</strong><span>AL MES</span><em>Sin alta · Sin renovación anual · Sin permanencia</em></div>
+</div></section>
+
+<section id="incluye"><div class="wrap">
+<div class="center"><h2>Qué incluye tu web económica</h2><p class="sub">Lo ponemos todo para que tú solo te ocupes de tu negocio.</p></div>
+<ul class="inc">
+<li>Dominio a tu nombre (tuempresa.es)</li><li>Alojamiento (hosting) rápido</li><li>Cuenta de correo profesional</li><li>Certificado SSL (web segura https)</li><li>Diseño adaptado a móvil y tablet</li><li>Logotipo de plantilla</li><li>Posicionamiento SEO básico</li><li>Botón de contacto y chat de WhatsApp</li><li>Enlaces a tus redes sociales</li><li>Asesoramiento para mejorar tus ventas</li>
+</ul>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<div class="center"><h2>Cuatro razones para elegirnos</h2></div><br>
+<div class="grid g3">
+<div class="card"><div class="ico">🛡️</div><h3>Con garantía</h3><p>Todo queda reflejado en contrato y factura. La cuota no sube nunca.</p></div>
+<div class="card"><div class="ico">💶</div><h3>Sin pagar alta</h3><p>No pagas nada por adelantado: solo la primera cuota mensual.</p></div>
+<div class="card"><div class="ico">🔓</div><h3>Sin permanencia</h3><p>Te das de baja cuando quieras, sin explicaciones ni penalizaciones.</p></div>
+<div class="card"><div class="ico">✅</div><h3>100 % terminada</h3><p>Nosotros montamos el contenido. Tú solo nos envías textos e imágenes.</p></div>
+</div>
+</div></section>
+
+<section id="precios"><div class="wrap">
+<div class="center"><h2>Precios de nuestras webs</h2><p class="sub">Elige el plan que mejor se ajusta a tu negocio. Puedes ampliarlo cuando quieras.</p></div>
+<div class="grid g3">
+<div class="card plan"><h3>Web Micro</h3><div class="p">10€<small>/mes</small></div>
+<ul><li class="y">Introducir tu contenido: 0€</li><li class="y">Renovación anual: 0€</li><li class="y">1 bloque de contenido</li><li class="y">Dominio, hosting, correo, SSL</li><li class="n">Menú de navegación</li></ul>
+<a class="btn pri" href="#presupuesto">Pedir presupuesto</a></div>
+<div class="card plan best"><span class="tag">MÁS ELEGIDA</span><h3>Web Presencial</h3><div class="p">15€<small>/mes</small></div>
+<ul><li class="y">Introducir tu contenido: 0€</li><li class="y">Renovación anual: 0€</li><li class="y">5 bloques de contenido</li><li class="y">Dominio, hosting, correo, SSL</li><li class="n">Menú de navegación</li></ul>
+<a class="btn" href="#presupuesto">Pedir presupuesto</a></div>
+<div class="card plan"><h3>Web Avanzada</h3><div class="p">15€<small>/mes</small></div>
+<ul><li class="y">Introducir tu contenido: 60€</li><li class="y">Renovación anual: 0€</li><li class="y">9 bloques de contenido</li><li class="y">Dominio, hosting, correo, SSL</li><li class="y">Menú de navegación</li></ul>
+<a class="btn pri" href="#presupuesto">Pedir presupuesto</a></div>
+</div>
+<p class="note">Precios + IVA. ¿Necesitas más contenido? Te preparamos un presupuesto a medida.</p>
+</div></section>
+
+<section class="alt"><div class="wrap split">
+<div><h2>¿Qué son los bloques?</h2>
+<p class="sub" style="margin-bottom:14px">Un bloque es una franja horizontal con un contenido bien diferenciado: lo que cabe en una pantalla de ordenador.</p>
+<p>A partir de 8 bloques añadimos un menú de navegación. Y puedes sumar los bloques que necesites sin que suba tu cuota.</p></div>
+<div class="blocks"><div>BLOQUE 1 · Cabecera</div><div>BLOQUE 2</div><div>BLOQUE 3</div><div>BLOQUE 4</div><div>Pie de web</div></div>
+</div></section>
+
+<section id="opiniones"><div class="wrap">
+<div class="center"><h2>Lo que dicen nuestros clientes</h2></div><br>
+<div class="grid g3">
+<div class="card"><div class="stars">★★★★★</div><p class="quote">“Trato cercano y la web quedó mejor de lo que esperaba. Entregada en el plazo prometido.”</p><div class="who">Marta G. · Peluquería</div></div>
+<div class="card"><div class="stars">★★★★★</div><p class="quote">“Precio muy ajustado y cero complicaciones. Me ayudaron incluso con los textos.”</p><div class="who">David P. · Fontanero autónomo</div></div>
+<div class="card"><div class="stars">★★★★☆</div><p class="quote">“Rápidos y claros. Desde que tengo web me llegan más consultas por WhatsApp.”</p><div class="who">Laura S. · Clínica de fisioterapia</div></div>
+</div>
+<p class="note">Opiniones de ejemplo: sustitúyelas por las de tus clientes reales.</p>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap" style="max-width:760px">
+<div class="center"><h2>Preguntas frecuentes</h2></div><br>
+<details><summary>¿Qué garantías tiene mi web?</summary><p>No hay permanencia: si no quieres seguir, nos pides la baja por email. Además, todo va con contrato y factura.</p></details>
+<details><summary>¿Puedo ampliar mi web más adelante?</summary><p>Sí. Puedes añadir textos, imágenes y bloques cuando quieras, a precios muy ajustados.</p></details>
+<details><summary>¿Qué diferencia hay entre una web barata y una más cara?</summary><p>Solo la cantidad de contenido. Seguridad, velocidad y diseño son los mismos en todos los planes.</p></details>
+<details><summary>¿Para quién es este servicio?</summary><p>Autónomos, comercios, técnicos, centros educativos o sanitarios y pymes que quieren presencia online sin una gran inversión.</p></details>
+</div></section>
+
+<section id="presupuesto"><div class="wrap">
+<div class="center"><h2>Presupuesto gratis y sin compromiso</h2><p class="sub">Cuéntanos qué necesitas y te respondemos en menos de 24 horas.</p></div>
+<form id="f">
+<label>Nombre<input required name="n" autocomplete="name"></label>
+<label>Email<input required type="email" name="e" autocomplete="email"></label>
+<label>Teléfono<input type="tel" name="t" autocomplete="tel"></label>
+<label>Modelo de web<select name="m"><option>Web Micro (1 bloque) · 10€/mes</option><option selected>Web Presencial (5 bloques) · 15€/mes</option><option>Web Avanzada (9 bloques) · 15€/mes</option><option>Otra, con más contenido</option></select></label>
+<label>Mensaje<textarea rows="4" name="x"></textarea></label>
+<label class="chk"><input type="checkbox" required> Acepto la política de privacidad</label>
+<button class="btn pri" type="submit">Enviar solicitud</button>
+<div id="ok" role="status">¡Gracias! Hemos recibido tu solicitud (demostración: el formulario no envía datos).</div>
+</form>
+</div></section>
+
+<footer><div class="wrap">
+<p><b>WebLigera</b> · Webs económicas para autónomos y pymes</p>
+<p>© 2026 Todos los derechos reservados · <a href="#inicio">Volver arriba</a></p>
+</div></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';this.reset();});
+</script>
+</body>
+</html>
